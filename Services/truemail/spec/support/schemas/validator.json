@@ -1,0 +1,434 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "$id": "http://example.com/example.json",
+  "type": "object",
+  "title": "The root schema",
+  "description": "The root schema comprises the entire JSON document.",
+  "default": {},
+  "required": [
+      "date",
+      "email",
+      "validation_type",
+      "success",
+      "errors",
+      "smtp_debug",
+      "configuration"
+  ],
+  "additionalProperties": false,
+  "properties": {
+      "date": {
+          "$id": "#/properties/date",
+          "type": "string",
+          "title": "The date schema",
+          "description": "An explanation about the purpose of this instance.",
+          "default": "",
+          "examples": [
+              "2020-05-10 14:14:37 +0300"
+          ]
+      },
+      "email": {
+          "$id": "#/properties/email",
+          "type": "string",
+          "title": "The email schema",
+          "description": "An explanation about the purpose of this instance.",
+          "default": "",
+          "examples": [
+              "keesha.schiller@trantowkihn.biz"
+          ]
+      },
+      "validation_type": {
+          "$id": "#/properties/validation_type",
+          "type": "string",
+          "title": "The validation_type schema",
+          "description": "An explanation about the purpose of this instance.",
+          "default": "",
+          "examples": [
+              "smtp"
+          ]
+      },
+      "success": {
+          "$id": "#/properties/success",
+          "type": [
+              "boolean",
+              "null"
+          ],
+          "title": "The success schema",
+          "description": "An explanation about the purpose of this instance.",
+          "default": false,
+          "examples": [
+              false
+          ]
+      },
+      "errors": {
+          "$id": "#/properties/errors",
+          "type": [
+              "object",
+              "null"
+          ],
+          "title": "The errors schema",
+          "description": "An explanation about the purpose of this instance.",
+          "default": {},
+          "examples": [
+              {
+                  "list_match": "blacklisted email",
+                  "regex": "email does not match the regular expression",
+                  "mx": "target host(s) not found",
+                  "mx_blacklist": "blacklisted mx server ip address",
+                  "smtp": "smtp error"
+              }
+          ],
+          "required": [],
+          "additionalProperties": false,
+          "properties": {
+              "list_match": {
+                  "$id": "#/properties/errors/properties/list_match",
+                  "type": "string",
+                  "title": "The list_match schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": "",
+                  "examples": [
+                      "blacklisted email"
+                  ]
+              },
+              "regex": {
+                  "$id": "#/properties/errors/properties/regex",
+                  "type": "string",
+                  "title": "The regex schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": "",
+                  "examples": [
+                      "email does not match the regular expression"
+                  ]
+              },
+              "mx": {
+                  "$id": "#/properties/errors/properties/mx",
+                  "type": "string",
+                  "title": "The mx schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": "",
+                  "examples": [
+                      "target host(s) not found"
+                  ]
+              },
+              "mx_blacklist": {
+                "$id": "#/properties/errors/properties/mx_blacklist",
+                "type": "string",
+                "title": "The mx_blacklist schema",
+                "description": "An explanation about the purpose of this instance.",
+                "default": "",
+                "examples": [
+                    "blacklisted mx server ip address"
+                ]
+              },
+              "smtp": {
+                  "$id": "#/properties/errors/properties/smtp",
+                  "type": "string",
+                  "title": "The smtp schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": "",
+                  "examples": [
+                      "smtp error"
+                  ]
+              }
+          }
+      },
+      "smtp_debug": {
+          "$id": "#/properties/smtp_debug",
+          "type": [
+              "array",
+              "null"
+          ],
+          "title": "The smtp_debug schema",
+          "description": "An explanation about the purpose of this instance.",
+          "default": [],
+          "examples": [
+              [
+                  {
+                      "port_opened": true,
+                      "mail_host": "9.52.83.39",
+                      "errors": {
+                          "rcptto": "user not found"
+                      },
+                      "connection": true
+                  }
+              ]
+          ],
+          "additionalItems": true,
+          "items": {
+              "$id": "#/properties/smtp_debug/items/0",
+              "type": "object",
+              "title": "The first items schema",
+              "description": "An explanation about the purpose of this instance.",
+              "default": {},
+              "examples": [
+                  {
+                      "mail_host": "9.52.83.39",
+                      "errors": {
+                          "rcptto": "user not found"
+                      },
+                      "connection": true,
+                      "port_opened": true
+                  }
+              ],
+              "required": [
+                  "mail_host",
+                  "port_opened",
+                  "connection",
+                  "errors"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                  "mail_host": {
+                      "$id": "#/properties/smtp_debug/items/0/properties/mail_host",
+                      "type": "string",
+                      "title": "The mail_host schema",
+                      "description": "An explanation about the purpose of this instance.",
+                      "default": "",
+                      "examples": [
+                          "9.52.83.39"
+                      ]
+                  },
+                  "port_opened": {
+                      "$id": "#/properties/smtp_debug/items/0/properties/port_opened",
+                      "type": "boolean",
+                      "title": "The port_opened schema",
+                      "description": "An explanation about the purpose of this instance.",
+                      "default": false,
+                      "examples": [
+                          true
+                      ]
+                  },
+                  "connection": {
+                      "$id": "#/properties/smtp_debug/items/0/properties/connection",
+                      "type": "boolean",
+                      "title": "The connection schema",
+                      "description": "An explanation about the purpose of this instance.",
+                      "default": false,
+                      "examples": [
+                          true
+                      ]
+                  },
+                  "errors": {
+                      "$id": "#/properties/smtp_debug/items/0/properties/errors",
+                      "type": "object",
+                      "title": "The errors schema",
+                      "description": "An explanation about the purpose of this instance.",
+                      "default": {},
+                      "examples": [
+                          {
+                              "rcptto": "user not found"
+                          }
+                      ],
+                      "required": [],
+                      "additionalProperties": false,
+                      "properties": {
+                          "rcptto": {
+                              "$id": "#/properties/smtp_debug/items/0/properties/errors/properties/rcptto",
+                              "type": "string",
+                              "title": "The rcptto schema",
+                              "description": "An explanation about the purpose of this instance.",
+                              "default": "",
+                              "examples": [
+                                  "user not found"
+                              ]
+                          }
+                      }
+                  }
+              }
+          }
+      },
+      "configuration": {
+          "$id": "#/properties/configuration",
+          "type": "object",
+          "title": "The configuration schema",
+          "description": "An explanation about the purpose of this instance.",
+          "default": {},
+          "examples": [
+              {
+                  "whitelist_validation": false,
+                  "whitelisted_emails": null,
+                  "blacklisted_emails": null,
+                  "whitelisted_domains": null,
+                  "blacklisted_domains": null,
+                  "blacklisted_mx_ip_addresses": null,
+                  "validation_type_by_domain": null,
+                  "smtp_error_body_pattern": "default gem value",
+                  "smtp_safe_check": false,
+                  "dns": null,
+                  "email_pattern": "default gem value",
+                  "not_rfc_mx_lookup_flow": false,
+                  "smtp_fail_fast": false
+              }
+          ],
+          "required": [
+              "validation_type_by_domain",
+              "whitelist_validation",
+              "whitelisted_emails",
+              "blacklisted_emails",
+              "whitelisted_domains",
+              "blacklisted_domains",
+              "blacklisted_mx_ip_addresses",
+              "dns",
+              "not_rfc_mx_lookup_flow",
+              "smtp_fail_fast",
+              "smtp_safe_check",
+              "email_pattern",
+              "smtp_error_body_pattern"
+          ],
+          "additionalProperties": false,
+          "properties": {
+              "validation_type_by_domain": {
+                  "$id": "#/properties/configuration/properties/validation_type_by_domain",
+                  "type": [
+                      "object",
+                      "null"
+                  ],
+                  "title": "The validation_type_by_domain schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": null,
+                  "examples": [
+                      null
+                  ]
+              },
+              "whitelist_validation": {
+                  "$id": "#/properties/configuration/properties/whitelist_validation",
+                  "type": "boolean",
+                  "title": "The whitelist_validation schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": false,
+                  "examples": [
+                      false
+                  ]
+              },
+              "whitelisted_emails": {
+                "$id": "#/properties/configuration/properties/whitelisted_emails",
+                "type": [
+                    "array",
+                    "null"
+                ],
+                "title": "The whitelisted_emails schema",
+                "description": "An explanation about the purpose of this instance.",
+                "default": null,
+                "examples": [
+                    null
+                ]
+            },
+            "blacklisted_emails": {
+                "$id": "#/properties/configuration/properties/blacklisted_emails",
+                "type": [
+                    "array",
+                    "null"
+                ],
+                "title": "The blacklisted_emails schema",
+                "description": "An explanation about the purpose of this instance.",
+                "default": null,
+                "examples": [
+                    null
+                ]
+            },
+              "whitelisted_domains": {
+                  "$id": "#/properties/configuration/properties/whitelisted_domains",
+                  "type": [
+                      "array",
+                      "null"
+                  ],
+                  "title": "The whitelisted_domains schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": null,
+                  "examples": [
+                      null
+                  ]
+              },
+              "blacklisted_domains": {
+                  "$id": "#/properties/configuration/properties/blacklisted_domains",
+                  "type": [
+                      "array",
+                      "null"
+                  ],
+                  "title": "The blacklisted_domains schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": null,
+                  "examples": [
+                      null
+                  ]
+              },
+              "blacklisted_mx_ip_addresses": {
+                "$id": "#/properties/configuration/properties/blacklisted_mx_ip_addresses",
+                "type": [
+                    "array",
+                    "null"
+                ],
+                "title": "The blacklisted mx ip addresses schema",
+                "description": "An explanation about the purpose of this instance.",
+                "default": null,
+                "examples": [
+                    null
+                ]
+            },
+              "dns": {
+                "$id": "#/properties/configuration/properties/dns",
+                "type": [
+                    "array",
+                    "null"
+                ],
+                "title": "The dns schema",
+                "description": "An explanation about the purpose of this instance.",
+                "default": null,
+                "examples": [
+                    null
+                ]
+            },
+              "not_rfc_mx_lookup_flow": {
+                  "$id": "#/properties/configuration/properties/not_rfc_mx_lookup_flow",
+                  "type": "boolean",
+                  "title": "The not_rfc_mx_lookup_flow schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": false,
+                  "examples": [
+                      false
+                  ]
+              },
+              "smtp_fail_fast": {
+                "$id": "#/properties/configuration/properties/smtp_fail_fast",
+                "type": "boolean",
+                "title": "The smtp_fail_fast schema",
+                "description": "An explanation about the purpose of this instance.",
+                "default": false,
+                "examples": [
+                    false
+                ]
+            },
+              "smtp_safe_check": {
+                  "$id": "#/properties/configuration/properties/smtp_safe_check",
+                  "type": "boolean",
+                  "title": "The smtp_safe_check schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": false,
+                  "examples": [
+                      false
+                  ]
+              },
+              "email_pattern": {
+                  "$id": "#/properties/configuration/properties/email_pattern",
+                  "type": "string",
+                  "title": "The email_pattern schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": "",
+                  "examples": [
+                      "default gem value"
+                  ]
+              },
+              "smtp_error_body_pattern": {
+                  "$id": "#/properties/configuration/properties/smtp_error_body_pattern",
+                  "type": "string",
+                  "title": "The smtp_error_body_pattern schema",
+                  "description": "An explanation about the purpose of this instance.",
+                  "default": "",
+                  "examples": [
+                      "default gem value"
+                  ]
+              }
+          }
+      }
+  }
+}

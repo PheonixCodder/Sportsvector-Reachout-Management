@@ -1,0 +1,16 @@
+{
+  "elapsed_seconds": 516.37,
+  "seq1_new_daily_cap": 55,
+  "seq2_new_daily_cap": 55,
+  "total_volunteer_community_paused": 231,
+  "paused_confirmed_in_apollo": 198,
+  "pause_reasons_breakdown": {
+    "au_nz_volunteer_community_club": 183,
+    "volunteer_committee_prefix": 2,
+    "non_core_or_volunteer_association": 12,
+    "au_nz_volunteer_committee_inbox": 1
+  },
+  "remaining_high_fit_commercial_active_seq1": 495,
+  "remaining_high_fit_commercial_active_seq2": 496,
+  "total_high_fit_commercial_active": 991
+}

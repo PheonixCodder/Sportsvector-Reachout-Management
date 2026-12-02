@@ -1,0 +1,52 @@
+{
+  "elapsed_seconds": 21.72,
+  "sender_mailbox": "sales@sportsvector.co",
+  "sign_off": "Sales Vector Team",
+  "pricing": "$300/month or $2,000/year",
+  "num_steps_per_sequence": 6,
+  "demo_videos_drive_url": "https://drive.google.com/drive/folders/1YKjonTeJnu6b2FtJ6VqELzwCtr0ule5i?usp=drive_link",
+  "total_verified_ready": 1322,
+  "seq1_brand_new_count": 582,
+  "seq2_followup_count": 740,
+  "by_sport": {
+    "Football": {
+      "total": 1141,
+      "seq1_brand_new": 464,
+      "seq2_followup": 677
+    },
+    "Padel": {
+      "total": 117,
+      "seq1_brand_new": 58,
+      "seq2_followup": 59
+    },
+    "Cricket": {
+      "total": 64,
+      "seq1_brand_new": 60,
+      "seq2_followup": 4
+    }
+  },
+  "lint_stats": {
+    "total_steps": 7932,
+    "passed_steps": 7932,
+    "violations_count": 0,
+    "sample_violations": [],
+    "min_new_words": 73,
+    "max_new_words": 112,
+    "min_reply_words": 51,
+    "max_reply_words": 95
+  },
+  "presend_audit_packet": "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\presend_audit_packet.md",
+  "sheet_tab_gids": {
+    "Sheet1": 0,
+    "Contacted 1x (Follow-Up Queue)": 45372599,
+    "High-Fit Needs Email Enrichment": 2038689559,
+    "Brand New Uncontacted Leads": 695179020,
+    "Replied & Do-Not-Auto-Enroll": 292183135,
+    "Verified By Sport (783 Ready)": 535459384,
+    "Sequence Copybook & Reply Playbook": 877635378
+  },
+  "files_exported": [
+    "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\seq1_brand_new_350_apollo_import.csv",
+    "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\seq2_followup_433_apollo_import.csv"
+  ]
+}

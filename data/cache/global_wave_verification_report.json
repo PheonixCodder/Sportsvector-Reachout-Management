@@ -1,0 +1,154 @@
+{
+  "total_brand_new_corporate_evaluated": 674,
+  "total_verified_safe_to_send": 350,
+  "total_named_decision_makers_safe": 97,
+  "gateways_fingerprinted": {
+    "m365": 199,
+    "google_workspace": 218,
+    "custom_smtp": 187,
+    "zoho": 7,
+    "yahoo_business": 3,
+    "mimecast": 13,
+    "barracuda": 4,
+    "proofpoint": 2,
+    "godaddy_workspace": 2,
+    "none": 39
+  },
+  "verification_results_breakdown": {
+    "deliverable": 350,
+    "unverified_free_mode_synthesized": 257,
+    "undeliverable_m365_user_not_found": 28,
+    "no_email_found": 39
+  },
+  "by_source_tab": {
+    "Australia": {
+      "total_corp": 98,
+      "verified_safe": 53,
+      "named_safe": 1,
+      "m365_blocked": 3,
+      "dead_mx": 3,
+      "unattested_hold": 39
+    },
+    "Bahrain": {
+      "total_corp": 10,
+      "verified_safe": 6,
+      "named_safe": 1,
+      "m365_blocked": 0,
+      "dead_mx": 1,
+      "unattested_hold": 3
+    },
+    "ICC Cricket Council": {
+      "total_corp": 68,
+      "verified_safe": 28,
+      "named_safe": 26,
+      "m365_blocked": 3,
+      "dead_mx": 6,
+      "unattested_hold": 31
+    },
+    "New Zealand": {
+      "total_corp": 11,
+      "verified_safe": 9,
+      "named_safe": 3,
+      "m365_blocked": 0,
+      "dead_mx": 0,
+      "unattested_hold": 2
+    },
+    "UK Kids Football Academy": {
+      "total_corp": 33,
+      "verified_safe": 18,
+      "named_safe": 1,
+      "m365_blocked": 3,
+      "dead_mx": 3,
+      "unattested_hold": 9
+    },
+    "US Football club": {
+      "total_corp": 207,
+      "verified_safe": 107,
+      "named_safe": 65,
+      "m365_blocked": 9,
+      "dead_mx": 2,
+      "unattested_hold": 89
+    },
+    "Gothia Cup (Youth Football)": {
+      "total_corp": 41,
+      "verified_safe": 21,
+      "named_safe": 0,
+      "m365_blocked": 3,
+      "dead_mx": 1,
+      "unattested_hold": 16
+    },
+    "Middle East": {
+      "total_corp": 16,
+      "verified_safe": 9,
+      "named_safe": 0,
+      "m365_blocked": 0,
+      "dead_mx": 3,
+      "unattested_hold": 4
+    },
+    "Nigeria": {
+      "total_corp": 17,
+      "verified_safe": 4,
+      "named_safe": 0,
+      "m365_blocked": 1,
+      "dead_mx": 4,
+      "unattested_hold": 8
+    },
+    "Saudi & Kuwait": {
+      "total_corp": 4,
+      "verified_safe": 2,
+      "named_safe": 0,
+      "m365_blocked": 0,
+      "dead_mx": 1,
+      "unattested_hold": 1
+    },
+    "South Africa": {
+      "total_corp": 49,
+      "verified_safe": 29,
+      "named_safe": 0,
+      "m365_blocked": 1,
+      "dead_mx": 4,
+      "unattested_hold": 15
+    },
+    "Spain": {
+      "total_corp": 14,
+      "verified_safe": 9,
+      "named_safe": 0,
+      "m365_blocked": 1,
+      "dead_mx": 1,
+      "unattested_hold": 3
+    },
+    "Turkey": {
+      "total_corp": 37,
+      "verified_safe": 10,
+      "named_safe": 0,
+      "m365_blocked": 1,
+      "dead_mx": 4,
+      "unattested_hold": 22
+    },
+    "UAE Football Academies": {
+      "total_corp": 63,
+      "verified_safe": 45,
+      "named_safe": 0,
+      "m365_blocked": 3,
+      "dead_mx": 5,
+      "unattested_hold": 10
+    },
+    "Argentina": {
+      "total_corp": 3,
+      "verified_safe": 0,
+      "named_safe": 0,
+      "m365_blocked": 0,
+      "dead_mx": 0,
+      "unattested_hold": 3
+    },
+    "Uk Padel": {
+      "total_corp": 3,
+      "verified_safe": 0,
+      "named_safe": 0,
+      "m365_blocked": 0,
+      "dead_mx": 1,
+      "unattested_hold": 2
+    }
+  },
+  "master_verified_csv": "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\global_all_verified_apollo_batch_2026-11-22.csv"
+}

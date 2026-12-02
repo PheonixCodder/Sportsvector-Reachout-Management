@@ -1,0 +1,86 @@
+# ==============================================================================
+# Vector Academy (sportsvector) — Master Repository .gitignore
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Secrets, Environment Files & Local MCP Credentials
+#    (Live keys live in .env, .mcp.json, and plugin mcp_config.json;
+#     commit the *.example.* templates instead)
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+.mcp.json
+!.mcp.example.json
+.agents/plugins/vector-academy-mcp/mcp_config.json
+!.agents/plugins/vector-academy-mcp/mcp_config.example.json
+
+*.pem
+*.key
+*credentials*.json
+*service_account*.json
+
+# ------------------------------------------------------------------------------
+# 2. Data Directory — Track Enriched/Verified CSVs, .docx, Reports & Checkpoints;
+#    Ignore Raw Scraper Dumps, Regenerable Verification Caches & Temp Snapshots
+# ------------------------------------------------------------------------------
+data/raw_maps/*
+!data/raw_maps/.gitkeep
+
+data/cache/bounceban_cache.json
+data/cache/mx_gateway_cache.json
+data/cache/*_readonly.xlsx
+data/cache/widad_reachout*
+
+**/*.tmp
+**/*.bak
+
+# ------------------------------------------------------------------------------
+# 3. Services Runtime State & Language Build Artifacts
+#    (All 7 Services/* directories are vendored & tracked; ignore runtime/build outputs)
+# ------------------------------------------------------------------------------
+Services/google-maps-scraper-kit/gmapsdata/*
+!Services/google-maps-scraper-kit/gmapsdata/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / JS (if used by tools or scrapers)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Rust / Go / Ruby local builds inside Services/
+Services/reacher/target/
+Services/openserp/openserp
+Services/**/*.exe
+Services/truemail/.bundle/
+Services/truemail/vendor/bundle/
+
+# ------------------------------------------------------------------------------
+# 4. OS, IDE & Microsoft Office Temporary Lock Files
+# ------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.swp
+*.swo
+*.log
+.vscode/
+.idea/

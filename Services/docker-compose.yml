@@ -1,0 +1,49 @@
+version: "3.9"
+
+# Unified Docker Compose Stack for Vector Academy Outreach Services
+# Location: Services/docker-compose.yml
+#
+# Ports:
+#   - 8080: Google Maps Lead Scraping Engine (gosom/google-maps-scraper)
+#   - 7000: OpenSERP Multi-Engine Search API (karust/openserp)
+#   - 8081: Reacher Rust SMTP & Mailbox Verifier (reacherhq/check-if-email-exists)
+#   - 8082: Truemail Ruby Email Validator HTTP Wrapper (truemail-rb/truemail)
+#   - 8083: Go Email Verifier HTTP Microservice (umuterturk/email-verifier)
+#
+# Quick Start Commands:
+#   Core Scraping & SERP:   docker compose -f Services/docker-compose.yml up -d google-maps-scraper openserp
+#   Full Stack w/ Verifiers: docker compose -f Services/docker-compose.yml --profile verifiers up -d
+
+services:
+  google-maps-scraper:
+    image: gosom/google-maps-scraper:latest
+    container_name: vector-academy-gmaps-scraper
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./google-maps-scraper-kit/gmapsdata:/gmapsdata
+    command: ["-data-folder", "/gmapsdata"]
+    restart: unless-stopped
+
+  openserp:
+    build:
+      context: ./openserp
+      dockerfile: Dockerfile
+    container_name: vector-academy-openserp
+    ports:
+      - "7000:7000"
+    command: ["serve", "-a", "0.0.0.0", "-p", "7000"]
+    restart: unless-stopped
+
+  reacher:
+    image: reacherhq/backend:latest
+    container_name: vector-academy-reacher
+    profiles: ["verifiers", "all"]
+    ports:
+      - "8081:8080"
+    environment:
+      - RCH__HTTP_HOST=0.0.0.0
+      - RCH__HTTP_PORT=8080
+      - RCH__HELLO_NAME=sportsvector.co
+      - RCH__FROM_EMAIL=info@sportsvector.co
+    restart: unless-stopped

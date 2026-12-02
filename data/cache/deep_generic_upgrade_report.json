@@ -1,0 +1,277 @@
+{
+  "elapsed_seconds": 616.41,
+  "total_scanned": 690,
+  "emails_upgraded_from_generic": 74,
+  "new_named_decision_makers_discovered": 113,
+  "upgrade_types_breakdown": {
+    "personal_email_on_site": 61,
+    "m365_verified_personal_email": 10,
+    "leadership_role_email_on_site": 3
+  },
+  "sample_upgrades": [
+    {
+      "orig_email": "info@maldivescricket.org",
+      "new_email": "info@maldivescricket.org",
+      "email_upgraded": false,
+      "upgrade_type": "none",
+      "name_upgraded": true,
+      "found_name": "Asadullah Khan By",
+      "found_title": "Academy Director"
+    },
+    {
+      "orig_email": "info@ugandacricket.com",
+      "new_email": "development@ugandacricket.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": true,
+      "found_name": "Jackson Kavuma",
+      "found_title": "Chairman"
+    },
+    {
+      "orig_email": "info@guernseycricket.com",
+      "new_email": "richard@guernseycricket.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Richard Headington",
+      "found_title": "COO"
+    },
+    {
+      "orig_email": "info@gibraltarcricket.com",
+      "new_email": "rcunningham@gibraltarcricket.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Richard Cunningham",
+      "found_title": "Operations Manager"
+    },
+    {
+      "orig_email": "info@detcityfc.com",
+      "new_email": "dani.evans@detcityfc.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Sean Mann",
+      "found_title": "CEO"
+    },
+    {
+      "orig_email": "info@shirleyrugby.co.nz",
+      "new_email": "juniors@shirleyrugby.co.nz",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Matt Roberts",
+      "found_title": "Chairman"
+    },
+    {
+      "orig_email": "contact@francecricket.com",
+      "new_email": "jubaid.ahamed@francecricket.com",
+      "email_upgraded": true,
+      "upgrade_type": "m365_verified_personal_email",
+      "name_upgraded": false,
+      "found_name": "Jubaid Ahamed",
+      "found_title": "President"
+    },
+    {
+      "orig_email": "jordan.schwartz@newyorkredbulls.com",
+      "new_email": "jordan.schwartz@newyorkredbulls.com",
+      "email_upgraded": false,
+      "upgrade_type": "none",
+      "name_upgraded": true,
+      "found_name": "Jonathan Rhodes Assistant",
+      "found_title": "Academy Director"
+    },
+    {
+      "orig_email": "info@fctulsa.com",
+      "new_email": "tore@fctulsa.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Kyle Craft",
+      "found_title": "Owner"
+    },
+    {
+      "orig_email": "customerservice@greenvilletriumph.com",
+      "new_email": "zprince@greenvilletriumph.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Joe Erwin",
+      "found_title": "GM"
+    },
+    {
+      "orig_email": "info@bhmlegion.com",
+      "new_email": "nwelden@bhmlegion.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Nick Hall",
+      "found_title": "CBO"
+    },
+    {
+      "orig_email": "partners@rhodeislandfc.com",
+      "new_email": "partners@rhodeislandfc.com",
+      "email_upgraded": false,
+      "upgrade_type": "none",
+      "name_upgraded": true,
+      "found_name": "Khano Smith",
+      "found_title": "Academy Director"
+    },
+    {
+      "orig_email": "readingunitedac@readingunitedac.com",
+      "new_email": "readingunitedac@readingunitedac.com",
+      "email_upgraded": false,
+      "upgrade_type": "none",
+      "name_upgraded": true,
+      "found_name": "Reading United",
+      "found_title": "Academy Director"
+    },
+    {
+      "orig_email": "contact@charlestonbattery.com",
+      "new_email": "rick@charlestonbattery.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Rob Salvatore",
+      "found_title": "Owner"
+    },
+    {
+      "orig_email": "info@newmexicoutd.com",
+      "new_email": "sales@newmexicoutd.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Ron Patel",
+      "found_title": "President"
+    },
+    {
+      "orig_email": "info@northeastrush.com",
+      "new_email": "danielle@northeastrush.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Craig Thomas",
+      "found_title": "CEO"
+    },
+    {
+      "orig_email": "info@fccapistrano.org",
+      "new_email": "peter@fccapistrano.org",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Peter Carey",
+      "found_title": "Owner"
+    },
+    {
+      "orig_email": "info@loucity.com",
+      "new_email": "communications@loucity.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Louisville City FC",
+      "found_title": "Academy Director"
+    },
+    {
+      "orig_email": "customerservice@sandiegofc.com",
+      "new_email": "tom.penn@sandiegofc.com",
+      "email_upgraded": true,
+      "upgrade_type": "m365_verified_personal_email",
+      "name_upgraded": false,
+      "found_name": "Tom Penn",
+      "found_title": "CEO"
+    },
+    {
+      "orig_email": "info@huntsvillecityfc.com",
+      "new_email": "bparker@huntsvillecityfc.com",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Chris O'Neal",
+      "found_title": "Head Coach"
+    },
+    {
+      "orig_email": "tickets@indyeleven.com",
+      "new_email": "eozdemir@indyeleven.com",
+      "email_upgraded": true,
+      "upgrade_type": "m365_verified_personal_email",
+      "name_upgraded": false,
+      "found_name": "Ersal Ozdemir",
+      "found_title": "Owner"
+    },
+    {
+      "orig_email": "president@southyarrasc.com.au",
+      "new_email": "president@southyarrasc.com.au",
+      "email_upgraded": false,
+      "upgrade_type": "none",
+      "name_upgraded": true,
+      "found_name": "Jordan Nelson",
+      "found_title": "President"
+    },
+    {
+      "orig_email": "admin@smfc.com.au",
+      "new_email": "admin@smfc.com.au",
+      "email_upgraded": false,
+      "upgrade_type": "none",
+      "name_upgraded": true,
+      "found_name": "George Kouroumalis",
+      "found_title": "Academy Director"
+    },
+    {
+      "orig_email": "admin@ymssoccer.net",
+      "new_email": "president@ymssoccer.net",
+      "email_upgraded": true,
+      "upgrade_type": "personal_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Kelly Corso",
+      "found_title": "Club Administrator"
+    },
+    {
+      "orig_email": "info@hartfordathletic.com",
+      "new_email": "academy@hartfordathletic.com",
+      "email_upgraded": true,
+      "upgrade_type": "leadership_role_email_on_site",
+      "name_upgraded": false,
+      "found_name": "Bruce Mandell",
+      "found_title": "Owner"
+    }
+  ],
+  "sequence_summary": {
+    "elapsed_seconds": 14.39,
+    "sender_mailbox": "sales@sportsvector.co",
+    "pricing": "$300/month or $2,000/year",
+    "demo_videos_drive_url": "https://drive.google.com/drive/folders/1YKjonTeJnu6b2FtJ6VqELzwCtr0ule5i?usp=drive_link",
+    "total_verified_ready": 783,
+    "seq1_brand_new_count": 350,
+    "seq2_followup_count": 433,
+    "by_sport": {
+      "Football": {
+        "total": 680,
+        "seq1_brand_new": 287,
+        "seq2_followup": 393
+      },
+      "Padel": {
+        "total": 73,
+        "seq1_brand_new": 34,
+        "seq2_followup": 39
+      },
+      "Cricket": {
+        "total": 30,
+        "seq1_brand_new": 29,
+        "seq2_followup": 1
+      }
+    },
+    "sheet_tab_gids": {
+      "Sheet1": 0,
+      "Contacted 1x (Follow-Up Queue)": 45372599,
+      "High-Fit Needs Email Enrichment": 2038689559,
+      "Brand New Uncontacted Leads": 695179020,
+      "Replied & Do-Not-Auto-Enroll": 292183135,
+      "Verified By Sport (783 Ready)": 535459384,
+      "Sequence Copybook & Reply Playbook": 877635378
+    },
+    "files_exported": [
+      "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\seq1_brand_new_350_apollo_import.csv",
+      "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\seq2_followup_433_apollo_import.csv"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "composio": {
+      "url": "https://connect.composio.dev/mcp",
+      "serverUrl": "https://connect.composio.dev/mcp",
+      "headers": {
+        "x-consumer-api-key": "<your_composio_consumer_api_key>"
+      }
+    },
+    "apollo-vector-academy": {
+      "url": "https://mcp.apollo.io/mcp",
+      "serverUrl": "https://mcp.apollo.io/mcp"
+    }
+  }
+}

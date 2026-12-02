@@ -1,0 +1,45 @@
+# Runs two local Google Maps scraper workers (Australia on :8080, MENA on :8081)
+# Bound strictly to 127.0.0.1 for local-only security.
+
+services:
+  google-maps-scraper:
+    image: gosom/google-maps-scraper:latest
+    container_name: gmaps-scraper
+    restart: unless-stopped
+    shm_size: "1gb"
+    command: ["-web", "-data-folder", "/gmapsdata", "-c", "5", "-pages-per-browser", "3"]
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - gmaps_data:/gmapsdata
+      - gmaps_cache:/opt
+
+  google-maps-scraper-mena:
+    image: gosom/google-maps-scraper:latest
+    container_name: gmaps-scraper-mena
+    restart: unless-stopped
+    shm_size: "1gb"
+    command: ["-web", "-data-folder", "/gmapsdata", "-c", "5", "-pages-per-browser", "3"]
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - gmaps_mena_data:/gmapsdata
+      - gmaps_cache:/opt
+
+  google-maps-scraper-3:
+    image: gosom/google-maps-scraper:latest
+    container_name: gmaps-scraper-3
+    restart: unless-stopped
+    shm_size: "1gb"
+    command: ["-web", "-data-folder", "/gmapsdata", "-c", "5", "-pages-per-browser", "3"]
+    ports:
+      - "127.0.0.1:8082:8080"
+    volumes:
+      - gmaps_eu3_data:/gmapsdata
+      - gmaps_cache:/opt
+
+volumes:
+  gmaps_data:
+  gmaps_mena_data:
+  gmaps_eu3_data:
+  gmaps_cache:

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "repo_root": "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector",
+  "missing_required_files": [],
+  "unauthorized_root_sprawl_items": [],
+  "verifier_self_test": {
+    "email": "info@sportsvector.co",
+    "result": "deliverable",
+    "score": 94,
+    "is_role": true,
+    "safe_to_send": true,
+    "gateway": "google_workspace",
+    "mode": "layer6_free_mode_live_website",
+    "verified_at": "2026-11-21T17:31:34Z",
+    "raw": {
+      "dns": {
+        "domain": "sportsvector.co",
+        "has_mx": true,
+        "mx": [
+          "10 alt4.aspmx.l.google.com",
+          "5 alt2.aspmx.l.google.com",
+          "10 alt3.aspmx.l.google.com",
+          "1 aspmx.l.google.com"
+        ],
+        "has_spf": true,
+        "has_dmarc": false,
+        "gateway": "google_workspace"
+      },
+      "m365": {},
+      "attested_url": "https://academy.sportsvector.co"
+    }
+  }
+}

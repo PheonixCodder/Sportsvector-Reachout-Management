@@ -1,0 +1,174 @@
+{
+  "new_master_spreadsheet_id": "1imgCd-TzL2m9xyiCYN-7k6F29v7dX4EllJM8OPvZmsw",
+  "new_master_spreadsheet_url": "https://docs.google.com/spreadsheets/d/1imgCd-TzL2m9xyiCYN-7k6F29v7dX4EllJM8OPvZmsw/edit",
+  "counts": {
+    "brand_new_uncontacted_total": 854,
+    "brand_new_corporate_domain": 674,
+    "brand_new_free_webmail": 180,
+    "contacted_1x_followup_total": 1277,
+    "contacted_1x_corporate_domain": 850,
+    "replied_and_do_not_auto_enroll": 22,
+    "high_fit_needs_enrichment": 88
+  },
+  "tab_breakdown": [
+    {
+      "tab": "ICC Cricket Council",
+      "total": 98,
+      "new_corp": 68,
+      "new_free": 20,
+      "contacted_1x": 6,
+      "replied": 1,
+      "no_email": 3
+    },
+    {
+      "tab": "US Football club",
+      "total": 538,
+      "new_corp": 207,
+      "new_free": 30,
+      "contacted_1x": 237,
+      "replied": 5,
+      "no_email": 11
+    },
+    {
+      "tab": "UK Kids Football Academy",
+      "total": 102,
+      "new_corp": 33,
+      "new_free": 14,
+      "contacted_1x": 51,
+      "replied": 1,
+      "no_email": 0
+    },
+    {
+      "tab": "Uk Padel",
+      "total": 73,
+      "new_corp": 3,
+      "new_free": 3,
+      "contacted_1x": 66,
+      "replied": 0,
+      "no_email": 0
+    },
+    {
+      "tab": "UAE Football Academies",
+      "total": 135,
+      "new_corp": 63,
+      "new_free": 20,
+      "contacted_1x": 36,
+      "replied": 1,
+      "no_email": 3
+    },
+    {
+      "tab": "Gothia Cup (Youth Football)",
+      "total": 62,
+      "new_corp": 41,
+      "new_free": 6,
+      "contacted_1x": 10,
+      "replied": 0,
+      "no_email": 3
+    },
+    {
+      "tab": "Nigeria",
+      "total": 143,
+      "new_corp": 17,
+      "new_free": 0,
+      "contacted_1x": 120,
+      "replied": 1,
+      "no_email": 0
+    },
+    {
+      "tab": "Argentina ",
+      "total": 40,
+      "new_corp": 3,
+      "new_free": 0,
+      "contacted_1x": 36,
+      "replied": 0,
+      "no_email": 0
+    },
+    {
+      "tab": "Australia",
+      "total": 468,
+      "new_corp": 98,
+      "new_free": 24,
+      "contacted_1x": 319,
+      "replied": 12,
+      "no_email": 3
+    },
+    {
+      "tab": "New Zealand",
+      "total": 125,
+      "new_corp": 11,
+      "new_free": 4,
+      "contacted_1x": 106,
+      "replied": 0,
+      "no_email": 0
+    },
+    {
+      "tab": "Spain",
+      "total": 20,
+      "new_corp": 14,
+      "new_free": 1,
+      "contacted_1x": 2,
+      "replied": 0,
+      "no_email": 0
+    },
+    {
+      "tab": "Middle East",
+      "total": 79,
+      "new_corp": 16,
+      "new_free": 6,
+      "contacted_1x": 54,
+      "replied": 1,
+      "no_email": 0
+    },
+    {
+      "tab": "South Africa",
+      "total": 281,
+      "new_corp": 49,
+      "new_free": 16,
+      "contacted_1x": 196,
+      "replied": 4,
+      "no_email": 4
+    },
+    {
+      "tab": "Turkey",
+      "total": 69,
+      "new_corp": 37,
+      "new_free": 28,
+      "contacted_1x": 0,
+      "replied": 0,
+      "no_email": 0
+    },
+    {
+      "tab": "Saudi & Kuwait",
+      "total": 50,
+      "new_corp": 4,
+      "new_free": 2,
+      "contacted_1x": 38,
+      "replied": 0,
+      "no_email": 0
+    },
+    {
+      "tab": "Bahrain",
+      "total": 24,
+      "new_corp": 10,
+      "new_free": 6,
+      "contacted_1x": 0,
+      "replied": 0,
+      "no_email": 6
+    },
+    {
+      "tab": "Major league cricket t20",
+      "total": 0,
+      "new_corp": 0,
+      "new_free": 0,
+      "contacted_1x": 0,
+      "replied": 0,
+      "no_email": 0
+    }
+  ],
+  "local_csv_files": {
+    "brand_new": "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\enriched\\01_brand_new_uncontacted_leads.csv",
+    "contacted_1x": "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\enriched\\02_contacted_once_followup_queue.csv",
+    "replied": "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\enriched\\03_replied_and_do_not_auto_enroll.csv",
+    "needs_enrichment": "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\enriched\\04_high_fit_needs_email_enrichment.csv"
+  }
+}

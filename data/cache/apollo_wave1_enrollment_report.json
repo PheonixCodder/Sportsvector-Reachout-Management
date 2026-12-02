@@ -1,0 +1,23 @@
+{
+  "elapsed_seconds": 652.98,
+  "sender_email": "sales@sportsvector.co",
+  "apollo_email_account_id": "6b0175ccab5430002047ffec",
+  "seq1_result": {
+    "sequence_id": "6b02f52f9d50b10018d555e1",
+    "label_name": "Seq 1 Brand New",
+    "target_count": 82,
+    "created_or_matched_contacts": 82,
+    "enrolled_contacts_count": 82,
+    "skipped_info": [],
+    "errors": []
+  },
+  "seq2_result": {
+    "sequence_id": "6b02f52e67a65f000c264494",
+    "label_name": "Seq 2 Follow-Up",
+    "target_count": 100,
+    "created_or_matched_contacts": 99,
+    "enrolled_contacts_count": 99,
+    "skipped_info": [],
+    "errors": []
+  }
+}

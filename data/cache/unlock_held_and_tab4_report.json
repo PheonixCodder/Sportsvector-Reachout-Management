@@ -1,0 +1,58 @@
+{
+  "elapsed_seconds": 1320.69,
+  "held_corporate_scanned": 604,
+  "held_unlock_breakdown": {
+    "remained_held": 124,
+    "unlocked_tab1_live_domain_mx_spf": 67,
+    "attested_orig_on_deep_subpage": 101,
+    "replaced_with_published_site_email": 113,
+    "unlocked_via_m365_personal_enum": 8,
+    "unlocked_tab2_historical_1x_spf_verified": 191
+  },
+  "tab4_curated_scanned": 88,
+  "tab4_outcomes": {
+    "skipped_placeholder_or_skip_fit": 6,
+    "tab4_still_missing_corporate_email": 47,
+    "tab4_unlocked_corporate": 35
+  },
+  "newly_added_from_tab4_to_tab1": 16,
+  "sequence_summary": {
+    "elapsed_seconds": 9.41,
+    "sender_mailbox": "sales@sportsvector.co",
+    "pricing": "$300/month or $2,000/year",
+    "demo_videos_drive_url": "https://drive.google.com/drive/folders/1YKjonTeJnu6b2FtJ6VqELzwCtr0ule5i?usp=drive_link",
+    "total_verified_ready": 1279,
+    "seq1_brand_new_count": 539,
+    "seq2_followup_count": 740,
+    "by_sport": {
+      "Football": {
+        "total": 1128,
+        "seq1_brand_new": 451,
+        "seq2_followup": 677
+      },
+      "Padel": {
+        "total": 102,
+        "seq1_brand_new": 43,
+        "seq2_followup": 59
+      },
+      "Cricket": {
+        "total": 49,
+        "seq1_brand_new": 45,
+        "seq2_followup": 4
+      }
+    },
+    "sheet_tab_gids": {
+      "Sheet1": 0,
+      "Contacted 1x (Follow-Up Queue)": 45372599,
+      "High-Fit Needs Email Enrichment": 2038689559,
+      "Brand New Uncontacted Leads": 695179020,
+      "Replied & Do-Not-Auto-Enroll": 292183135,
+      "Verified By Sport (783 Ready)": 535459384,
+      "Sequence Copybook & Reply Playbook": 877635378
+    },
+    "files_exported": [
+      "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\seq1_brand_new_350_apollo_import.csv",
+      "C:\\Users\\ubaid\\OneDrive\\Desktop\\sportsvector\\data\\verified_batches\\seq2_followup_433_apollo_import.csv"
+    ]
+  }
+}
