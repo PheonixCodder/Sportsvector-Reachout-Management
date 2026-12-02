@@ -62,7 +62,7 @@ Everything needed to operate this system—including all 7 service codebases in 
 ### Step-by-Step Setup After Cloning
 ```bash
 # 1. Clone the repository
-git clone <YOUR_PRIVATE_GITHUB_REPO_URL> sportsvector
+git clone https://github.com/PheonixCodder/Sportsvector-Reachout-Management.git sportsvector
 cd sportsvector
 
 # 2. Install Python dependencies (core pipelines use Python stdlib + python-docx)
